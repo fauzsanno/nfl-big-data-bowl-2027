@@ -143,7 +143,3 @@ A staff could use Table 1 week to week only if a single game's top speed were a 
 - Game top speed depends on opportunity. Separation is measured at the throw and ignores quarterback, protection and target choice; route assignment is not random; receiver speeds span a narrow range.
 - POST HOC analyses: usage control (Section 3.1); fixed 2.0 s window, CROSS regrouping and cushion check (3.2); exclusion of the one player whose games exceeded the 17-game-per-season window by one (results unchanged); the no-draft-slot models (3.3); and the all-seasons pressure sample and left–right route audit (3.4).
 - No multiplicity correction is applied; read intervals, not p-values.
-
-## 7. Reproducibility
-
-One Kaggle notebook reproduces every number from the competition data with fixed seeds and writes no player-level tables: **[Public Kaggle notebook](PASTE_NOTEBOOK_URL_HERE)**
